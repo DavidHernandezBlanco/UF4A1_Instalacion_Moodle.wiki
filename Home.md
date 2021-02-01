@@ -4,7 +4,10 @@ Procesador: 1GHz (mínimo), se recomienda 2GHZ doble núcleo o más.
 Memoria: 512 (mínimo), 1GB o más es fuertemente recomendado.
 Considere servidores separados para el "frente en web" y la base de datos.
 
+
 Instalación Moodle:
+
+
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen1.png)
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen2.png)
