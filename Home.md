@@ -59,7 +59,7 @@ Continuamos con la información poniendo el puerto de la base de datos:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen11.png)
 
-Continuamos:
+Continuamos y aceptamos la licencia de copyright:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen12.png)
 
