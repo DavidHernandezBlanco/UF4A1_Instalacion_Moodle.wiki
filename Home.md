@@ -63,15 +63,15 @@ Continuamos y aceptamos la licencia de copyright:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen12.png)
 
-A mi me da un error y lo voy a solucionar:
+A mi me dan dos errores que los voy a solucionar:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen13.png)
 
-Voy al documento config.php para cambiar los parámetros y he cambiado mysql a mariadb:
+Voy al documento config.php para cambiar los parámetros y cambiando "mysql" por "mariadb":
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen14.png)
 
-En el segundo error que nos da, he ido a una extensión y he quitado el punto y coma de extensión=intl:
+En el segundo error que nos da, he ido a la extensión, he quitado el punto y coma de extensión=intl y ya debería de funcionar todo correctamente sin ningún fallo:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen15.png)
 
@@ -79,11 +79,11 @@ Reiniciamos Apache:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen16.png)
 
-Seguimos:
+Seguimos ya que cumple todos los requisitos correspondientes:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen17.png)
 
-Se empieza a instalar:
+Se empieza a instalar moodle en local:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen18.png)
 
