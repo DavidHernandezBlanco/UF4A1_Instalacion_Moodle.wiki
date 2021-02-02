@@ -87,11 +87,11 @@ Se empieza a instalar moodle en local:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen18.png)
 
-Ponemos la información correspondiente:
+Ponemos la información correspondiente, el nombre de usuario, contraseña válida, etc:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen19.png)
 
-Seguimos con la instalación de Moodle:
+Seguimos con la instalación de Moodle modificando la página principal:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen20.png)
 
