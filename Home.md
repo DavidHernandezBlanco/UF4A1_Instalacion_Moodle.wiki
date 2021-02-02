@@ -63,11 +63,11 @@ A mi me da un error y lo voy a solucionar:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen13.png)
 
-Voy al documento config.php para cambiar los parametros y he cambiado mysql a mariadb:
+Voy al documento config.php para cambiar los parámetros y he cambiado mysql a mariadb:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen14.png)
 
-En el segundo error que nos da he ido a una extensión y he quitado el punto y coma de extensión=intl:
+En el segundo error que nos da, he ido a una extensión y he quitado el punto y coma de extensión=intl:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen15.png)
 
