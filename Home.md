@@ -47,7 +47,7 @@ Seleccionamos un idioma:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen8.png)
 
-Seleccionamos el controlador de la base de datos:
+Confirmamos el directorio de moodle:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen9.png)
 
