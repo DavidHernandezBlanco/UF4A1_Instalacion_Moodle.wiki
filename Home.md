@@ -15,6 +15,18 @@ Instalamos MOODLE 3.10.1:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen1.png)
 
+Añadimos la base de datos:
+
+![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen5.png)
+
+Ponemos el nombre de la base de datos:
+
+![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/6.png)
+
+Escribimos en el navegador localhost/(nombre de la base de datos):
+
+![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen7.png)
+
 Me da un error que dice que no puede acceder:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen2.png)
@@ -26,14 +38,6 @@ El error viene que que se a instalado una versión de moodle muy nueva y no es c
 Añadimos en la carpeta htdocs:
 
 ![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen4.png)
-
-Añadimos la base de datos:
-
-![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/Imagen5.png)
-
-Ponemos el nombre de la base de datos:
-
-![](https://github.com/DavidHernandezBlanco/UF4A1_Instalacion_Moodle/blob/main/6.png)
 
 Escribimos en el navegador localhost/(nombre de la base de datos):
 
